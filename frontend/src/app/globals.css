@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zinc-850: #1f1f23;
+  --color-zinc-650: #4d4d56;
+  --color-zinc-550: #7a7a85;
+  --color-emerald-455: #34d399;
+  --color-rose-455: #f87171;
+  --color-amber-455: #fbbf24;
+  --color-emerald-450: #10b981;
+  --color-rose-450: #ef4444;
+  --color-amber-450: #f59e0b;
+}
+
+:root {
+  --background: #09090b;
+  --foreground: #f4f4f5;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, sans-serif;
+}

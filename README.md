@@ -49,7 +49,7 @@ This project requires **MongoDB** as its primary database via Mongoose ORM. You 
    
    > [!IMPORTANT]
    > Replace the `MONGO_URI` value with your actual MongoDB connection string.
-   > If you are also using the verification script (`verify-api.js`), configure `MONGODB_URI` with the same value.
+  
 
    **Example Configuration:**
    ```env
